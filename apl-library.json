@@ -1,0 +1,20 @@
+{
+  "name": "honeybadger",
+  "package": "honeybadger",
+  "version": "1.0.0",
+  "title": "مكتبة honeybadger — مكتبة honeybadger للغة APL للغة APL",
+  "description": "مكتبة honeybadger للغة APL. كلمات عربية للغة APL تلف حزمة honeybadger.",
+  "entry": "honeybadger_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "honeybadger"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "honeybadger"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-honeybadger"
+}
